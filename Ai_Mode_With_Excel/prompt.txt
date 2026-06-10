@@ -1,0 +1,10 @@
+Find the domain for the company "{company}". 
+If exact name match is found or the company contains a recognized US legal entity suffix like (LLC, INC, CORP, etc.), 
+add tag as valid and leave multiple_company_info as blank list. If no exact name match is found, do not populate the details directly. 
+Instead, document all potential matches (the 5 most relevant ones) in multiple_company_info key, tag the entry as 'generic', and leave all remaining fields empty except for multiple_company_info.
+Include only US based companies if multiple found.
+Leave domain column blank if no domain found. Return JSON only in the following format:
+{{ "input_company_name": "{company}", "registered_company_name": "", "company_tag": "valid|person|generic|junk|domain", "domain": "", "company_country": 
+"Include all countries where the company has its presence, separated by commas", "source_link": "", "acquiring_company_name": "", "acquiring_company_domain": "", "Rationale":"", "multiple_company_info":
+ [{{"company_name": "","company_domain":"", "company_rationale":"", "source_link":"" }},
+{{"company_name": "","company_domain":"", "company_rationale":"", "source_link":""}}] }}

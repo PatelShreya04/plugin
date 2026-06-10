@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "AI Plugin-Test",
+  "version": "1.0.0",
+  "description": "Batch-processes rows from Excel through Google AI and saves responses",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AI Plugin-Test"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "prompt.txt",
+        "xlsx.min.js",
+        "Non_Workable_Records_050626.xlsx"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AI Single QA",
+  "version": "1.0.0",
+  "description": "Submits prompt.txt to Google AI and appends Q/A to Excel",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AI Single QA"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["prompt.txt"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
